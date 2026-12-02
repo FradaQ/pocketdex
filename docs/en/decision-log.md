@@ -6,6 +6,11 @@ For each product discussion with a material outcome, record the date, request or
 
 ## 2026-12-01
 
+### Commit and PR Format
+
+- **Decision.** Use `type(scope): short summary` for commit and PR titles, with `docs`, `fix`, `feat`, `test`, or `chore` as the primary type. Include small patches under `fix`.
+- **Updated.** Both repository guidelines and the [GitHub PR template](../../.github/pull_request_template.md).
+
 ### Direct Push for Documentation
 
 - **Decision.** The owner authorized committing and pushing verified documentation changes directly to GitHub, including accompanying illustrative assets and previews.

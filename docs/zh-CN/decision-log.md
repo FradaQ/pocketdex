@@ -6,6 +6,11 @@
 
 ## 2026-12-01
 
+### 统一提交和 PR 格式
+
+- **决定**　提交和 PR 标题统一使用 `type(scope): short summary`，按 `docs`、`fix`、`feat`、`test` 或 `chore` 标明主要类型。小修和补丁归入 `fix`。
+- **更新**　中英文仓库协作指引和 [GitHub PR 模板](../../.github/pull_request_template.md)。
+
 ### 文档可直接推送
 
 - **决定**　项目负责人授权文档改动检查后直接提交并推送 GitHub，适用于配套说明性素材和预览。
