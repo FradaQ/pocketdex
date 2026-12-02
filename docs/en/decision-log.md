@@ -4,6 +4,14 @@
 
 For each product discussion with a material outcome, record the date, request or feedback, decision or open point, and affected documents or feature IDs. Summarize relevant discussion and outcomes. Keep personal details, private configuration, and raw camera media in their private environments.
 
+## 2026-12-02
+
+### First Pokémon Icon Set
+
+- **Decision.** Add a bilingual shortlist to the design showcase covering the 10 MVP species and 10 additional candidates.
+- **Pending.** Artwork for all 20 entries.
+- **Updated.** [Design guidelines](design-system.md) · [Pokémon icon shortlist](../design/components-preview.html#pokemon-icons).
+
 ## 2026-12-01
 
 ### PD-01 Implementation and Stack

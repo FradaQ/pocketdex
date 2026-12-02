@@ -42,6 +42,8 @@ These examples are for design review. Scan-to-unlock remains planned.
 
 Icons use an original 8 × 8 grid with integer scaling to 24 × 24. Motifs share a 12 × 12 base grid and a warm background. Keep pixel edges sharp. Icon-only buttons need names and touch targets at least 44 × 44.
 
+[View the first 20 Pokémon on the icon shortlist](../design/components-preview.html#pokemon-icons). The list includes the 10 MVP species and 10 additions. Artwork is pending.
+
 ## Core Palette
 
 ![Core palette, status colors, and suggested color balance](../design/pocketdex-color-palette-pixel.png)
