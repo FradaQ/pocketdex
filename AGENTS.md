@@ -28,6 +28,8 @@ PocketDex 是一个以相机识别宝可梦为核心的公开 Web 项目。修�
 
 ## 提交与 Pull Request / Commits and Pull Requests
 
+- 项目负责人单人开发时，验证后直接推送到仓库默认分支 `main`，无需为自己的改动开 PR。外部贡献或主动请求评审时，可使用下方 PR 格式。
+
 - 每次提交用简短英文说明，格式为 `type(scope): short summary`。按主要意图选择 `docs`（文档）、`fix`（修复，含小修和补丁）、`feat`（新增功能）、`test`（测试）或 `chore`（构建、依赖及仓库维护）。例如 `fix(camera): prevent duplicate scans`。
 - 一个提交表达一个明确意图。独立的文档更新和功能修复分开提交，紧随功能或修复所需的文档可以同一次提交。
 - PR 标题沿用提交格式。使用 [PR 模板](.github/pull_request_template.md)交代改动和原因、关联需求、验证结果及待确认项。界面改动附截图或预览，关联明确时带上路线图编号。

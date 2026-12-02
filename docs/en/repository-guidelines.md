@@ -28,6 +28,8 @@ PocketDex is a public Web project for identifying Pokémon with a camera. Read t
 
 ## Commits and Pull Requests
 
+- During solo development, the owner can push verified changes directly to the default branch, `main`, without opening a PR. Use the PR format below for outside contributions or when requesting review.
+
 - Write each commit subject in concise English using `type(scope): short summary`. Choose `docs` for documentation, `fix` for fixes including small patches, `feat` for new functionality, `test` for tests, or `chore` for build, dependency, and repository maintenance. Example: `fix(camera): prevent duplicate scans`.
 - Give each commit a clear purpose. Split independent documentation and feature fixes. Keep documentation that directly supports a feature or fix with that change.
 - Use the same format for PR titles. Follow the [PR template](../../.github/pull_request_template.md) to describe what changed, why, related work, verification, and open items. Include a screenshot or preview for UI changes and a roadmap ID where relevant.

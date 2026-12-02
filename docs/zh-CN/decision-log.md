@@ -18,6 +18,10 @@
 - **决定**　将色板、交互组件与 100 枚可搜索的像素图标合入同一页。候选图标统一使用 `ink.primary`，每枚图标保留文字来源标注。
 - **更新**　[设计规范](design-system.md) · [设计系统展示页](../design/components-preview.html) · [图标库直达](../design/components-preview.html#icon-library)。
 
+### 单人开发直接推送默认分支
+
+- **决定**　项目负责人单人开发时，验证后直接推送现有默认分支 `main`。提交继续使用分类格式，PR 模板供外部贡献和主动评审使用。
+
 ### 统一提交和 PR 格式
 
 - **决定**　提交和 PR 标题统一使用 `type(scope): short summary`，按 `docs`、`fix`、`feat`、`test` 或 `chore` 标明主要类型。小修和补丁归入 `fix`。

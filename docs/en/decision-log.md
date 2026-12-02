@@ -18,6 +18,10 @@ For each product discussion with a material outcome, record the date, request or
 - **Decision.** Combine the palette, interactive components, and 100 searchable pixel icons in one showcase. Use `ink.primary` across the icon library and credit each icon in text.
 - **Updated.** [Design guidelines](design-system.md) · [Design showcase](../design/components-preview.html) · [Icon library](../design/components-preview.html#icon-library).
 
+### Direct Push During Solo Development
+
+- **Decision.** During solo development, push verified changes directly to the existing default branch, `main`. Keep typed commit subjects and use the PR template for outside contributions and requested reviews.
+
 ### Commit and PR Format
 
 - **Decision.** Use `type(scope): short summary` for commit and PR titles, with `docs`, `fix`, `feat`, `test`, or `chore` as the primary type. Include small patches under `fix`.
