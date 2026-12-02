@@ -1,8 +1,10 @@
+export type SpeciesType = '电' | '草' | '毒' | '火' | '水' | '飞行' | '一般' | '妖精' | '超能力';
+
 export interface Species {
   id: number;
   zh: string;
   en: string;
-  types: readonly string[];
+  types: readonly SpeciesType[];
 }
 
 export const catalog: readonly Species[] = [

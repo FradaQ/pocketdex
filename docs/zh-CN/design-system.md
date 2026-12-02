@@ -28,6 +28,10 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 像素图标与装饰 / Pixel Icons & Motifs
 
+公开 Web Demo 的界面图标和机身装饰使用 SVG，包括按钮图标、下拉指示、结果标记、状态灯与扫描叠层。使用硬边和阶梯轮廓，避免平滑曲线。
+
+属性标签同时显示对应的像素图标、中文属性名和底色。首次发现使用徽章，已发现使用勾号，未发现的图鉴条目使用锁。
+
 ![PocketDex 图标与装饰样例，包含扫描、语音、收藏、图鉴、翻页及三种装饰](../design/pocketdex-icons-and-motifs-pixel-v5.png)
 
 [打开 100 枚像素图标库](../design/components-preview.html#icon-library)。候选图标分为 10 组。展示页的图标统一使用深墨色 `ink.primary`（`#172C37`）。每枚图标下方标明来源，包含口袋图鉴自绘和采用 MIT 许可证的 Pixelarticons。新版上下箭头使用实心阶梯箭头和像素短柄。

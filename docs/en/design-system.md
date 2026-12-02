@@ -28,6 +28,10 @@ These examples are for design review. Scan-to-unlock remains planned.
 
 ## Pixel Icons & Motifs
 
+Use SVG for icons and device graphics in the public Web demo, including button icons, the select indicator, result symbols, status lights, and the scanning overlay. Use crisp edges and stepped contours.
+
+Type labels pair a pixel icon and background color with the written type name. Use a badge for first discoveries, a check for known entries, and a lock for undiscovered entries.
+
 ![Pixel icons, scan frame, sphere, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v5.png)
 
 [Browse the 100-icon pixel library](../design/components-preview.html#icon-library). All ten groups use `ink.primary` (`#172C37`) in the showcase. Each tile credits PocketDex or MIT-licensed Pixelarticons. The vertical navigation arrows use stepped heads and short stems.

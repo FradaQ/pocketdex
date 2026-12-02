@@ -6,11 +6,32 @@ For each product discussion with a material outcome, record the date, request or
 
 ## 2026-12-02
 
+### PD-01 Demo Type and Discovery Icons
+
+- **Feedback.** Add pixel icons to types and discovery states and reuse the library where an icon conveys meaning.
+- **Decision.** Add icons for the nine types represented by the ten demo species. Use a badge for first discoveries, a check for known entries, and a lock for undiscovered entries. Draw icons for Poison, Normal, Fairy, and Psychic.
+- **Related.** [PD-01](roadmap.md) · [Design guidelines](design-system.md).
+
+### Local Preview of Submitted Artwork
+
+- Ten submitted pixel images are shown in the local Pokémon icon showcase. The project owner identified the red character with the serrated silhouette as Charizard (No. 006).
+
+### PD-01 Demo Pixel Graphics
+
+- **Decision.** Use pixel-style SVG across the demo’s button icons, select indicator, result symbols, device lights, and scanning overlay. Keep the native select interaction and live camera video.
+- **Related.** [PD-01](roadmap.md) · [Pixel icons and motifs](design-system.md#pixel-icons--motifs).
+
 ### First Pokémon Icon Set
 
 - **Decision.** Add a bilingual shortlist to the design showcase covering the 10 MVP species and 10 additional candidates.
 - **Pending.** Artwork for all 20 entries.
 - **Updated.** [Design guidelines](design-system.md) · [Pokémon icon shortlist](../design/components-preview.html#pokemon-icons).
+
+### PD-01 Demo Icons and Bottom Controls
+
+- **Feedback.** The demo omitted original PocketDex icons and the left-hand up and down keys. The scan and secondary buttons also differed from the design.
+- **Decision.** Reuse the original pixel icons. Place the stepped arrows on the left, the scan key in the center, and the camera and discovery buttons in a stack on the right. Show four discovery entries per page and disable each paging key when the collection is closed or its page boundary is reached.
+- **Related.** [PD-01](roadmap.md) · [Design guidelines](design-system.md).
 
 ## 2026-12-01
 

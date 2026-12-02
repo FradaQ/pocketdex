@@ -9,6 +9,7 @@ module.exports = {
   copy: {
     patterns: [
       { from: '../../docs/design/fonts', to: 'dist/static/fonts' },
+      { from: '../../docs/design/pixelarticons-LICENSE.txt', to: 'dist/static/pixelarticons-LICENSE.txt' },
     ],
     options: {},
   },
