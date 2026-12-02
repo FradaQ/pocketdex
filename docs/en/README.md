@@ -34,8 +34,25 @@ This public repository covers the mobile Web app, demos, and documentation. The 
 | [Engineering plan](engineering-plan.md) | Dependencies, milestones, and device testing |
 | [Repository guidelines](repository-guidelines.md) | Engineering, language, and verification conventions |
 
-The design system and interactive component preview are available. Camera recognition, Mandarin narration, and the WeChat client are planned.
+The design system, interactive component preview, and mobile Web scan demo are available. Live recognition, Mandarin narration, and the WeChat client are planned.
 
 ## Contributing
 
 Follow the repository for updates, [open an issue](https://github.com/FradaQ/pocketdex/issues) to suggest an improvement, or submit a scoped pull request for the Web app, design, or documentation. For documentation changes, update both language versions.
+
+## Run the Scan Demo
+
+[Open the mobile Web demo](https://pocketdex-scan-demo.frada-qin.chatgpt.site).
+
+Use Node.js 22 or newer. From the project root, run:
+
+```bash
+npm ci
+npm run typecheck
+npm run build
+npm run preview
+```
+
+Open the preview URL printed in the terminal. The default is `http://127.0.0.1:4173`. Pick a species from the sample selector, press Scan, then run a simulated scan. A first discovery lights up the local record. The optional camera feed stays in the browser. Use a trusted HTTPS URL for phone testing across devices.
+
+Run `npm run api` in a separate terminal for the Node.js health endpoint at `http://127.0.0.1:8787/health`.

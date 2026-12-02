@@ -34,4 +34,21 @@
 | [工程计划](docs/zh-CN/engineering-plan.md) | 平台依赖、里程碑与真机验证 |
 | [仓库协作指引](AGENTS.md) | 开发约定、文档语言与验证要求 |
 
-当前阶段已完成设计系统和交互预览。相机识别、普通话朗读与微信端仍在规划中。欢迎通过[问题反馈](https://github.com/FradaQ/pocketdex/issues)提出建议，也可以提交合并请求，改进设计、文档或网页版。
+当前提供设计系统、交互组件预览和手机网页扫描演示。真实识别、普通话朗读与微信端仍在规划中。欢迎通过[问题反馈](https://github.com/FradaQ/pocketdex/issues)提出建议，也可以提交合并请求，改进设计、文档或网页版。
+
+## 运行扫描演示
+
+[打开手机网页演示](https://pocketdex-scan-demo.frada-qin.chatgpt.site)。
+
+需要 Node.js 22 或更新版本。在项目根目录执行：
+
+```bash
+npm ci
+npm run typecheck
+npm run build
+npm run preview
+```
+
+使用终端显示的预览地址。默认本机地址为 `http://127.0.0.1:4173`。从「模拟目标」选择一种宝可梦，按「扫描」，再按「模拟扫描」。首次结果会点亮本机发现记录。相机预览为可选功能，画面只留在浏览器内。手机跨设备测试请使用受信任的 HTTPS 地址。
+
+另开终端运行 `npm run api`，可访问 `http://127.0.0.1:8787/health` 检查 Node.js 服务状态。

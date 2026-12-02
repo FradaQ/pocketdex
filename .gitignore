@@ -5,3 +5,4 @@ dist/
 !.env.example
 project.private.config.json
 .DS_Store
+.swc/

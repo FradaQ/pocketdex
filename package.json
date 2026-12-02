@@ -1,0 +1,14 @@
+{
+  "name": "pocketdex",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/web"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "npm run dev -w @pocketdex/web",
+    "build": "npm run build -w @pocketdex/web",
+    "typecheck": "npm run typecheck -w @pocketdex/web",
+    "api": "node apps/api/server.mjs",
+    "preview": "node scripts/preview.mjs"
+  }
+}

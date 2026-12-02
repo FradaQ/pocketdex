@@ -6,7 +6,7 @@ The recommended order is **P0 → P1 → P2 → P3**. Design samples and a compo
 
 | ID | Priority | Feature | Status |
 | --- | --- | --- | --- |
-| PD-01 | P0 | Mobile Web foundation and public demo. Use the red shell and pixel design, and mock the idle, scan, result, and rescan flow. Verify iOS Safari, Android Chrome, and HTTPS. | Unscheduled |
+| PD-01 | P0 | Mobile Web foundation and public demo. Use the red shell and pixel design, and mock the idle, scan, result, and rescan flow. Verify iOS Safari, Android Chrome, and HTTPS. | In progress. Compiled mock flow verified. Physical-device checks pending. |
 | PD-02 | P0 | Camera and live recognition. Cover permission, live preview, automatic and manual scans, scan line, frame screening, deduplication, timeouts, retries, and unknown or uncertain results. Camera frames are ephemeral by default. | Unscheduled |
 | PD-03 | P0 | Initial ten species with color art, bilingual names, number, types, height, weight, and description. Unlock first discoveries and show progress. Keep favorites independent and persist locally. Attempt Mandarin narration, with replay and mute. | Unscheduled |
 | PD-04 | P1 | Pokédex list, name and number search, generation and region filters, dual-type intersection, and collection filters. A sphere button toggles caught status and persists it across cards and details. | Unscheduled |
