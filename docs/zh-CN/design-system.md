@@ -5,7 +5,7 @@
 **版本**　v0.8
 **基线**　以当前全屏原型的配色为准，供手机 Web App（H5）与微信小程序共用。本文定义组件与布局的默认值。整机比例和机械造型继续在原型中评审。
 
-[打开组件交互预览](../design/components-preview.html)
+[打开设计系统展示页](../design/components-preview.html)
 
 ## 品牌方向 / Brand Direction
 
@@ -30,7 +30,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ![PocketDex 图标与装饰样例，包含扫描、语音、收藏、图鉴、翻页及三种装饰](../design/pocketdex-icons-and-motifs-pixel-v5.png)
 
-[打开 100 枚像素图标库](../design/pixel-icon-library.html)。候选图标分为 10 组。绿色线稿为口袋图鉴自绘，其他线稿选自 Pixelarticons，采用 MIT 许可证。新版上下箭头使用实心阶梯箭头和像素短柄。
+[打开 100 枚像素图标库](../design/components-preview.html#icon-library)。候选图标分为 10 组。展示页的图标统一使用深墨色 `ink.primary`（`#172C37`）。每枚图标下方标明来源，包含口袋图鉴自绘和采用 MIT 许可证的 Pixelarticons。新版上下箭头使用实心阶梯箭头和像素短柄。
 
 | 元素 | 用途与规范 |
 | --- | --- |

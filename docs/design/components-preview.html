@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PocketDex 组件预览</title>
+<title>PocketDex 设计系统 / Design System</title>
 <style>
 @font-face {
   font-family: Silkscreen;
@@ -148,18 +148,33 @@ textarea { min-height: 96px; resize: vertical; }
   .pixel-ball { width: 24px; height: 24px; }
   .title-line h1 { font-size: 1.15rem; }
 }
+.design-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
+.design-links a, .credits a { color: inherit; text-underline-offset: 3px; }
+.palette { display: block; width: 100%; height: auto; }
+.icon-toolbar { display: flex; gap: 8px 12px; align-items: center; flex-wrap: wrap; }
+.icon-toolbar input { width: min(100%, 24rem); }
+#icons { display: grid; gap: var(--space-6); }
+.icon-group h3 { margin: 0 0 8px; font-size: 1rem; }
+.group-label { margin-inline-start: 8px; color: #495562; font-size: .875rem; }
+.icon-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 8px; }
+.icon { display: grid; justify-items: center; align-content: start; padding: 8px 4px; background: var(--paper); text-align: center; }
+.icon svg { display: block; width: 48px; height: 48px; shape-rendering: crispEdges; color: var(--ink); }
+.icon span { font-family: "Fusion Pixel SC", system-ui, sans-serif; }
+.icon small, .credits { font-size: .875rem; }
+.icon-source { color: #495562; }
 </style>
+<script src="./icon-library-data.js" defer></script>
+<script src="./icon-library.js" defer></script>
 </head>
 <body>
 <header><div class="wrapper">
   <div>
   <div class="title-line">
     <canvas class="pixel pixel-ball" data-sprite="ball" width="12" height="12" aria-hidden="true"></canvas>
-    <h1><span class="display-type">PocketDex</span> <span class="zh-pixel">组件预览</span></h1>
+    <h1><span class="display-type">PocketDex</span> <span class="zh-pixel">设计系统</span></h1>
   </div>
-  <p>按钮、输入框、对齐与间距</p>
-  <nav aria-label="组件目录">
-    <a href="#typography">字体</a><a href="#buttons">按钮</a><a href="#inputs">输入框</a><a href="#alignment">对齐</a><a href="#spacing">间距</a><a href="./pixel-icon-library.html">像素图标库</a>
+  <nav aria-label="设计系统目录">
+    <a href="#palette">配色</a><a href="#typography">字体</a><a href="#buttons">按钮</a><a href="#inputs">输入框</a><a href="#alignment">对齐</a><a href="#spacing">间距</a><a href="#icon-library">像素图标库</a>
   </nav>
   </div>
   <div class="pixel-scene" aria-hidden="true">
@@ -169,6 +184,15 @@ textarea { min-height: 96px; resize: vertical; }
   </div>
 </div></header>
 <main class="wrapper">
+  <section id="palette">
+    <h2>配色 <span class="display-type">/ Palette</span></h2>
+    <div class="design-links">
+      <a href="../zh-CN/design-system.md">完整设计规范</a>
+      <a href="../en/design-system.md" lang="en">Design guidelines</a>
+      <a href="./pocketdex-color-palette-pixel.png">查看完整色板</a>
+    </div>
+    <img class="palette" src="./pocketdex-color-palette-pixel.png" alt="口袋图鉴配色与使用比例">
+  </section>
   <section id="typography">
     <h2>像素字体 <span class="display-type">/ Typography</span></h2>
     <div class="type-samples">
@@ -228,6 +252,16 @@ textarea { min-height: 96px; resize: vertical; }
       <div><span style="--size:32px"></span>32 px</div>
     </div>
     <div class="spacing-box"><div class="spacing-inner"><p>外框内边距 padding 16 px</p><p>两行之间 gap 12 px，组件自身 margin 0</p></div></div>
+  </section>
+  <section id="icon-library">
+    <h2>像素图标库 <span class="display-type">/ Pixel Icons</span></h2>
+    <div class="icon-toolbar">
+      <label for="icon-search">搜索图标 / Search icons</label>
+      <input id="icon-search" type="search" placeholder="相机 / Camera" aria-controls="icons">
+      <span role="status" id="icon-count"></span>
+    </div>
+    <div id="icons"></div>
+    <p class="credits">图标来源标在各图标下方。<a href="https://github.com/halfmage/pixelarticons">Pixelarticons</a> 采用 <a href="./pixelarticons-LICENSE.txt">MIT 许可证</a>。</p>
   </section>
 </main>
 <script>

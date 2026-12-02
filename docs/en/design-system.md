@@ -5,7 +5,7 @@
 **Version**　v0.8
 **Baseline**　The full-screen prototype establishes color and shared interaction rules. Device proportions and mechanical details remain under design review.
 
-[Open the interactive component preview](../design/components-preview.html)
+[Open the design system showcase](../design/components-preview.html)
 
 ## Brand Direction
 
@@ -30,7 +30,7 @@ These examples are for design review. Scan-to-unlock remains planned.
 
 ![Pixel icons, scan frame, sphere, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v5.png)
 
-[Browse the 100-icon pixel library](../design/pixel-icon-library.html). Ten groups combine PocketDex originals and MIT-licensed Pixelarticons. The vertical navigation arrows use stepped heads and short stems.
+[Browse the 100-icon pixel library](../design/components-preview.html#icon-library). All ten groups use `ink.primary` (`#172C37`) in the showcase. Each tile credits PocketDex or MIT-licensed Pixelarticons. The vertical navigation arrows use stepped heads and short stems.
 
 | Element | Use |
 | --- | --- |

@@ -6,6 +6,18 @@ For each product discussion with a material outcome, record the date, request or
 
 ## 2026-12-01
 
+### PD-01 Implementation and Stack
+
+- **Decision.** Use Taro H5, React, TypeScript, and Webpack 5 for the mobile Web demo. Use a Node.js health check, browser camera preview, and local discovery storage. Simulated scans use ten sample targets without a recognition service or API key.
+- **Verification.** Type checking, production build, local preview, font delivery, health endpoint, and compiled scan, first discovery, repeat scan, and collection flows passed. Real iOS Safari and Android Chrome checks are pending.
+- **Related.** [PD-01](roadmap.md) · [Run instructions](README.md#run-the-scan-demo).
+
+### Design System and Icon Showcase
+
+- **Feedback.** Use a consistent icon color and bring the competition design system and icon library together.
+- **Decision.** Combine the palette, interactive components, and 100 searchable pixel icons in one showcase. Use `ink.primary` across the icon library and credit each icon in text.
+- **Updated.** [Design guidelines](design-system.md) · [Design showcase](../design/components-preview.html) · [Icon library](../design/components-preview.html#icon-library).
+
 ### Commit and PR Format
 
 - **Decision.** Use `type(scope): short summary` for commit and PR titles, with `docs`, `fix`, `feat`, `test`, or `chore` as the primary type. Include small patches under `fix`.
@@ -35,4 +47,4 @@ For each product discussion with a material outcome, record the date, request or
 | Platforms and repositories | Mobile Web first. The Web project and demo can be public. The WeChat Mini Program uses a separate private codebase. |
 | Brand and UI | Use 口袋图鉴 in Chinese and PocketDex in English. Use the full-screen red shell, inset display, retro pixel style, and Chinese and English pixel fonts. Dual-screen and expanded hardware controls still need design verification. See the [design system](design-system.md). |
 | Discovery and collection | Unlock on the first confident scan. A favorite marks preference. Living Dex caught status is a manual mark. See PD-03 and PD-04. |
-| Icons and preview | The current component preview and 100-icon candidate library include stepped up/down arrows, original icons, and attributed open-source icons. See the [icon preview](../design/pixel-icon-library.html). |
+| Icons and preview | The current component preview and 100-icon candidate library include stepped up/down arrows, original icons, and attributed open-source icons. See the [icon preview](../design/components-preview.html#icon-library). |

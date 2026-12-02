@@ -19,7 +19,7 @@ PocketDex is a Chinese-first camera Pokédex. Point your phone at a Pokémon toy
 
 ![Chinese and English pixel typography samples](../design/mock-typography-pixel.png)
 
-[Pixel icon library](../design/pixel-icon-library.html) · [Full design system](design-system.md) · [Palette and color balance](../design/pocketdex-color-palette-pixel.png) · [Interactive component preview](../design/components-preview.html)
+[Design system showcase](../design/components-preview.html) · [Jump to the pixel icon library](../design/components-preview.html#icon-library) · [Full design guidelines](design-system.md)
 
 Clone the repository and open `docs/design/components-preview.html` in a browser to try the controls. The bundled fonts support offline use. The preview uses sample data.
 

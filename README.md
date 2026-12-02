@@ -19,7 +19,7 @@
 
 ![口袋图鉴的中英文像素字体样张](docs/design/mock-typography-pixel.png)
 
-[像素图标库](docs/design/pixel-icon-library.html) · [完整品牌与设计规范](docs/zh-CN/design-system.md) · [查看色板和配色比例](docs/design/pocketdex-color-palette-pixel.png) · [组件网页预览](docs/design/components-preview.html)
+[设计系统展示页](docs/design/components-preview.html) · [直达像素图标库](docs/design/components-preview.html#icon-library) · [完整设计规范](docs/zh-CN/design-system.md)
 
 在本地打开 `docs/design/components-preview.html` 可试按扫描和收藏、测试输入状态，并查看对齐和间距。网页预览依赖同目录下的 `fonts/`，克隆仓库后可离线查看。预览使用示例数据。
 
