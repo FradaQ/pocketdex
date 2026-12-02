@@ -6,7 +6,7 @@
 
 口袋图鉴是一个中文优先的学习项目。用手机对准玩具、卡牌或插画上的宝可梦，小屏从取景器切换为彩色图鉴，显示识别结果并播放普通话简介。首次识别会点亮对应条目，收藏则用来标记喜欢的宝可梦。
 
-![口袋图鉴的像素图标、红白球、取景框和绿色发现徽章](docs/design/pocketdex-icons-and-motifs-pixel-v4.png)
+![口袋图鉴的像素图标、红白球、取景框和绿色发现徽章](docs/design/pocketdex-icons-and-motifs-pixel-v5.png)
 
 ## 品牌设计
 
@@ -19,7 +19,7 @@
 
 ![口袋图鉴的中英文像素字体样张](docs/design/mock-typography-pixel.png)
 
-[完整品牌与设计规范](docs/zh-CN/design-system.md) · [查看色板和配色比例](docs/design/pocketdex-color-palette-pixel.png) · [组件网页预览](docs/design/components-preview.html)
+[像素图标库](docs/design/pixel-icon-library.html) · [完整品牌与设计规范](docs/zh-CN/design-system.md) · [查看色板和配色比例](docs/design/pocketdex-color-palette-pixel.png) · [组件网页预览](docs/design/components-preview.html)
 
 在本地打开 `docs/design/components-preview.html` 可试按扫描和收藏、测试输入状态，并查看对齐和间距。网页预览依赖同目录下的 `fonts/`，克隆仓库后可离线查看。预览使用示例数据。
 

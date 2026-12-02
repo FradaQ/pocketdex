@@ -6,7 +6,7 @@
 
 PocketDex is a Chinese-first camera Pokédex. Point your phone at a Pokémon toy, card, or drawing. The built-in screen switches from viewfinder to a color Pokédex entry and plays a short Mandarin introduction. A first identification unlocks that species, and favorites mark the Pokémon you like.
 
-![Pixel icons, red-and-cream sphere, viewfinder, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v4.png)
+![Pixel icons, red-and-cream sphere, viewfinder, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v5.png)
 
 ## Brand & Design
 
@@ -19,7 +19,7 @@ PocketDex is a Chinese-first camera Pokédex. Point your phone at a Pokémon toy
 
 ![Chinese and English pixel typography samples](../design/mock-typography-pixel.png)
 
-[Full design system](design-system.md) · [Palette and color balance](../design/pocketdex-color-palette-pixel.png) · [Interactive component preview](../design/components-preview.html)
+[Pixel icon library](../design/pixel-icon-library.html) · [Full design system](design-system.md) · [Palette and color balance](../design/pocketdex-color-palette-pixel.png) · [Interactive component preview](../design/components-preview.html)
 
 Clone the repository and open `docs/design/components-preview.html` in a browser to try the controls. The bundled fonts support offline use. The preview uses sample data.
 

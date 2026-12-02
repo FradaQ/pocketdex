@@ -1,0 +1,33 @@
+# PocketDex Requirements and Decision Log
+
+[简体中文](../zh-CN/decision-log.md) · [Feature roadmap](roadmap.md)
+
+For each product discussion with a material outcome, record the date, request or feedback, decision or open point, and affected documents or feature IDs. Summarize relevant discussion and outcomes. Keep personal details, private configuration, and raw camera media in their private environments.
+
+## 2026-12-01
+
+### Direct Push for Documentation
+
+- **Decision.** The owner authorized committing and pushing verified documentation changes directly to GitHub, including accompanying illustrative assets and previews.
+- **Updated.** [Repository guidelines](repository-guidelines.md).
+
+### Requirement and Change Tracking
+
+- **Request.** Maintain written records for feature additions, design changes, and decisions made in discussion.
+- **Decision.** Use the roadmap for current priorities and status and this log for discussion and change history. Update detailed product or design specifications when behavior changes. Record verification and related commits after implementation.
+- **Updated.** [Roadmap](roadmap.md) · [Repository guidelines](repository-guidelines.md).
+
+### Scan MVP and Follow-Up Priorities
+
+- **Discussion.** Deliver a phone demo of the ten-species scan flow before adding deeper search, collection, and reference data. Treat dual screens, A/B buttons, and opening animation as follow-up design work.
+- **Current order.** P0 covers the Web demo, camera recognition, discovery, and narration. P1 covers search, collection, and detailed entries. P2 covers device interaction and forms. P3 covers species and platform expansion. PD-01 is the recommended start, with the first implementation module still open.
+- **References.** [Product specification](product-spec.md) · [Feature specification (Traditional Chinese)](../FEATURE_SPEC.md) · [Engineering plan](engineering-plan.md).
+
+### Earlier Decisions Captured Here
+
+| Topic | Latest baseline |
+| --- | --- |
+| Platforms and repositories | Mobile Web first. The Web project and demo can be public. The WeChat Mini Program uses a separate private codebase. |
+| Brand and UI | Use 口袋图鉴 in Chinese and PocketDex in English. Use the full-screen red shell, inset display, retro pixel style, and Chinese and English pixel fonts. Dual-screen and expanded hardware controls still need design verification. See the [design system](design-system.md). |
+| Discovery and collection | Unlock on the first confident scan. A favorite marks preference. Living Dex caught status is a manual mark. See PD-03 and PD-04. |
+| Icons and preview | The current component preview and 100-icon candidate library include stepped up/down arrows, original icons, and attributed open-source icons. See the [icon preview](../design/pixel-icon-library.html). |

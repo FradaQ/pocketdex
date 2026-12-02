@@ -10,6 +10,14 @@ PocketDex 是一个以相机识别宝可梦为核心的公开 Web 项目。修�
 - 维护完整的中文和英文文档，两个版本互相链接。API、代码标识和文件路径沿用原文。
 - 宝可梦名单保留中英文物种名。小程序界面默认使用简体中文。
 
+## 需求与决策记录 / Tracking Requirements and Decisions
+
+- 每次讨论产生新增需求、设计反馈、范围或优先级调整时，同一轮更新[需求与决策日志](docs/zh-CN/decision-log.md)。标明是提议、已决定还是待定，记录相关文档与功能编号。
+- 功能清单、优先级和进度以[路线图](docs/zh-CN/roadmap.md)为准。交互或验收条件变更时，同步更新[功能规格](docs/FEATURE_SPEC.md)或对应的产品、设计文档。
+- 保持中英文路线图和日志对应。实施验收后记录结果及已有的提交或 PR 链接。公开文档仅保留与项目有关的讨论摘要。
+
+- 仅涉及项目文档及其说明用配图、示例和预览素材的更新，检查后可直接提交并推送到 GitHub，无需逐次向项目负责人确认。
+
 ## 工程约定 / Engineering Conventions
 
 - Web 使用 Taro、React 和 TypeScript，服务端使用 Node.js 和 TypeScript。将平台 API 封装在适配器中，客户端与服务端共享 TypeScript 类型和运行时校验规则。

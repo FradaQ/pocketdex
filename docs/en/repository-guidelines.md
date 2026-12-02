@@ -10,6 +10,14 @@ PocketDex is a public Web project for identifying Pokémon with a camera. Read t
 - Maintain complete Chinese and English documentation with links between the two editions. Preserve original API names, code identifiers, and file paths.
 - Include both Chinese and English species names. The default app UI language is Simplified Chinese.
 
+## Tracking Requirements and Decisions
+
+- When a discussion adds a feature, changes design, scope, or priority, update the [requirements and decision log](decision-log.md) in the same work session. Record whether it is proposed, decided, or open, and link the relevant documents and feature IDs.
+- Use the [roadmap](roadmap.md) for the feature list, priorities, and status. Update the [feature specification](../FEATURE_SPEC.md) or the relevant product and design documents when behavior or acceptance criteria change.
+- Keep both language versions of the roadmap and log in sync. Record verification and existing commit or pull request links after acceptance. Keep public notes focused on project decisions.
+
+- Documentation-only updates, including their illustrative images, examples, and previews, can be committed and pushed to GitHub after verification without asking the owner each time.
+
 ## Engineering Conventions
 
 - Use Taro, React, and TypeScript for the Web client and Node.js with TypeScript for the API. Wrap platform APIs in adapters. Share TypeScript types and runtime validation.

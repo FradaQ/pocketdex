@@ -106,7 +106,7 @@ button:disabled { opacity: .58; cursor: default; }
   background: var(--green); border-color: #16422a; color: #fff3cc; box-shadow: 3px 3px #16422a;
 }
 .text-button { background: transparent; border-color: transparent; text-decoration: underline; }
-.icon-button { width: 44px; padding: 0; font-size: 24px; }
+.icon-button { width: 44px; padding: 0; display: inline-grid; place-items: center; }
 .actions { align-items: center; }
 #button-status { min-height: 24px; }
 .form { display: grid; gap: var(--space-3); max-width: 480px; }
@@ -159,7 +159,7 @@ textarea { min-height: 96px; resize: vertical; }
   </div>
   <p>按钮、输入框、对齐与间距</p>
   <nav aria-label="组件目录">
-    <a href="#typography">字体</a><a href="#buttons">按钮</a><a href="#inputs">输入框</a><a href="#alignment">对齐</a><a href="#spacing">间距</a>
+    <a href="#typography">字体</a><a href="#buttons">按钮</a><a href="#inputs">输入框</a><a href="#alignment">对齐</a><a href="#spacing">间距</a><a href="./pixel-icon-library.html">像素图标库</a>
   </nav>
   </div>
   <div class="pixel-scene" aria-hidden="true">
@@ -181,7 +181,8 @@ textarea { min-height: 96px; resize: vertical; }
     <div class="actions">
       <button class="primary" id="scan">扫描</button>
       <button id="favorite" aria-pressed="false">☆ 收藏</button>
-      <button class="icon-button" id="next-page" aria-label="下一页">⌄</button>
+      <button class="icon-button" id="previous-page" aria-label="上一页"><svg class="pixel-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M9 0h3v3h-3zM12 0h3v3h-3zM9 3h3v3h-3zM12 3h3v3h-3zM6 6h3v3h-3zM9 6h3v3h-3zM12 6h3v3h-3zM15 6h3v3h-3zM6 9h3v3h-3zM9 9h3v3h-3zM12 9h3v3h-3zM15 9h3v3h-3zM3 12h3v3h-3zM6 12h3v3h-3zM9 12h3v3h-3zM12 12h3v3h-3zM15 12h3v3h-3zM18 12h3v3h-3zM9 15h3v3h-3zM12 15h3v3h-3zM9 18h3v3h-3zM12 18h3v3h-3z"/></svg></button>
+      <button class="icon-button" id="next-page" aria-label="下一页"><svg class="pixel-arrow" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" shape-rendering="crispEdges"><path fill="currentColor" d="M9 3h3v3h-3zM12 3h3v3h-3zM9 6h3v3h-3zM12 6h3v3h-3zM3 9h3v3h-3zM6 9h3v3h-3zM9 9h3v3h-3zM12 9h3v3h-3zM15 9h3v3h-3zM18 9h3v3h-3zM6 12h3v3h-3zM9 12h3v3h-3zM12 12h3v3h-3zM15 12h3v3h-3zM6 15h3v3h-3zM9 15h3v3h-3zM12 15h3v3h-3zM15 15h3v3h-3zM9 18h3v3h-3zM12 18h3v3h-3zM9 21h3v3h-3zM12 21h3v3h-3z"/></svg></button>
       <button class="text-button" id="view-entry">查看图鉴</button>
       <button disabled>暂不可用</button>
     </div>
@@ -283,6 +284,9 @@ favorite.addEventListener('click', () => {
   const saved = favorite.getAttribute('aria-pressed') !== 'true';
   favorite.setAttribute('aria-pressed', String(saved));
   favorite.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+});
+document.querySelector('#previous-page').addEventListener('click', () => {
+  status.textContent = '方向键示例：上一页。';
 });
 document.querySelector('#next-page').addEventListener('click', () => {
   status.textContent = '方向键示例：下一页。';

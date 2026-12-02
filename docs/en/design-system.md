@@ -2,7 +2,7 @@
 
 [简体中文](../zh-CN/design-system.md)
 
-**Version**　v0.7
+**Version**　v0.8
 **Baseline**　The full-screen prototype establishes color and shared interaction rules. Device proportions and mechanical details remain under design review.
 
 [Open the interactive component preview](../design/components-preview.html)
@@ -28,12 +28,14 @@ These examples are for design review. Scan-to-unlock remains planned.
 
 ## Pixel Icons & Motifs
 
-![Pixel icons, scan frame, sphere, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v4.png)
+![Pixel icons, scan frame, sphere, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v5.png)
+
+[Browse the 100-icon pixel library](../design/pixel-icon-library.html). Ten groups combine PocketDex originals and MIT-licensed Pixelarticons. The vertical navigation arrows use stepped heads and short stems.
 
 | Element | Use |
 | --- | --- |
 | Scan, Replay, Favorite, and Pokédex | Use a four-corner reticle, speaker, star, and grid. Use a filled star and a label for the selected favorite state. |
-| Previous and Next | Use complementary pixel chevrons, matching the left-side keys. Disable when navigation is unavailable. |
+| Previous and Next | Use mirrored stepped arrows with short pixel stems, matching the left-side keys. Disable when navigation is unavailable. |
 | Red-and-cream pixel sphere | Use a stepped round silhouette, central highlight, and two highlight tones. Use as a small collection motif or a low-contrast watermark. |
 | Reticle and scan line | Use four corner marks, a central cross, and bottom ticks. Show a moving line during scans. Use a static line and text with reduced motion. |
 | Discovery badge | Briefly show a stepped round badge, a small dark green `#256039` pixel checkmark, and a few sparks beside the discovery text. |
