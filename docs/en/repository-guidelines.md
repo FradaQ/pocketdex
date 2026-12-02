@@ -1,8 +1,8 @@
-# PocketDex Repository Guidelines
+# PocketDex · 口袋图鉴 Repository Guidelines
 
-[简体中文](AGENTS.md)
+[简体中文](../../AGENTS.md)
 
-PocketDex is a public Web project for identifying Pokémon with a camera. Read the [product specification](PRODUCT_SPEC.en.md), [architecture](ARCHITECTURE.en.md), and [engineering plan](ENGINEERING_PLAN.en.md) before changing behavior. The current stage covers planning, design, and demos. Review implementation scope with the project owner.
+PocketDex is a public Web project for identifying Pokémon with a camera. Read the [product specification](product-spec.md), [architecture](architecture.md), and [engineering plan](engineering-plan.md) before changing behavior. The current stage covers planning, design, and demos. Review implementation scope with the project owner.
 
 ## Communication and Documentation
 

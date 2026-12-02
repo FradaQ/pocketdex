@@ -1,6 +1,6 @@
-# PocketDex Engineering Plan
+# PocketDex · 口袋图鉴 Engineering Plan
 
-[简体中文](ENGINEERING_PLAN.md)
+[简体中文](../zh-CN/engineering-plan.md)
 
 **Status**　Draft for review. Implementation begins after approval.
 

@@ -1,6 +1,6 @@
-# PocketDex Product Specification
+# PocketDex · 口袋图鉴 Product Specification
 
-[简体中文](PRODUCT_SPEC.md)
+[简体中文](../zh-CN/product-spec.md)
 
 **Status**　Draft for review.
 
@@ -37,7 +37,7 @@ Use original device graphics, original electronic sounds, legible text and touch
 
 The vertical layout is a full-screen red handheld shell, with a recessed display, a status light, and mechanical controls. The inset display handles idle, aiming, scanning, results, and error states in place. Results show the species name, number and type first, then stats and a brief description. The center scan key starts or resumes scanning. Replay and favorite are secondary actions. Scan animation tracks the request lifecycle.
 
-See the [brand and design system](DESIGN_SYSTEM.en.md) for colors, typography, motifs, and component rules.
+See the [brand and design system](design-system.md) for colors, typography, motifs, and component rules.
 
 ## Acceptance Criteria
 
@@ -45,6 +45,6 @@ See the [brand and design system](DESIGN_SYSTEM.en.md) for colors, typography, m
 - Unknown, ambiguous, and unsupported subjects yield no definitive entry, narration, or collection record.
 - Confident results use validated catalog data. Audio corresponds to the displayed species and stops when leaving the result or backgrounding the app.
 - Selected frames are ephemeral by default. The collection stores species IDs and discovery times, with no photo gallery or upload history.
-- See the [engineering acceptance targets](ENGINEERING_PLAN.en.md#evaluation-and-mvp-acceptance) for accuracy, latency, and audio.
+- See the [engineering acceptance targets](engineering-plan.md#evaluation-and-mvp-acceptance) for accuracy, latency, and audio.
 
 The MVP excludes public release of the WeChat Mini Program, monetization, ads, social features, multiplayer battles, account registration, open-ended AI chat, and AI-generated Pokémon characters. The Web repository and demos may be public. Publish only assets that are cleared for distribution.

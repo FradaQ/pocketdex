@@ -1,8 +1,8 @@
-# PocketDex Architecture
+# PocketDex · 口袋图鉴 Architecture
 
-[简体中文](ARCHITECTURE.md)
+[简体中文](../zh-CN/architecture.md)
 
-**Status**　Proposed. See the [product specification](PRODUCT_SPEC.en.md) and [engineering plan](ENGINEERING_PLAN.en.md).
+**Status**　Proposed. See the [product specification](product-spec.md) and [engineering plan](engineering-plan.md).
 
 ## Repository Layout
 
@@ -22,7 +22,10 @@ packages/
   catalog/                 Validated, versioned PokéAPI snapshot
 scripts/                   Catalog import and narration generation
 tests/                     Contract, controller, and integration fixtures
-docs/                      Design, device checks, and evaluation procedures
+docs/                      Design assets, previews, and bilingual documentation
+  design/
+  zh-CN/
+  en/
 ```
 
 Use npm workspaces and one lockfile. The Web client uses Taro, React, and TypeScript. The HTTPS service uses Node.js and TypeScript. The WeChat Mini Program uses a separate private codebase. Keep private test media separate and ignore build output and local secret configuration.

@@ -1,12 +1,12 @@
-# PocketDex
+# PocketDex · 口袋图鉴
 
-[简体中文](README.md)
+> **[阅读中文版 →](../../README.md)** · **English**
 
 **A red handheld Pokédex, right on your phone.**
 
 PocketDex is a Chinese-first camera Pokédex. Point your phone at a Pokémon toy, card, or drawing. The built-in screen switches from viewfinder to a color Pokédex entry and plays a short Mandarin introduction. A first identification unlocks that species, and favorites mark the Pokémon you like.
 
-![Pixel icons, red-and-cream sphere, viewfinder, and discovery badge](docs/design/pocketdex-icons-and-motifs-pixel-v4.png)
+![Pixel icons, red-and-cream sphere, viewfinder, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v4.png)
 
 ## Brand & Design
 
@@ -17,9 +17,9 @@ PocketDex is a Chinese-first camera Pokédex. Point your phone at a Pokémon toy
 | Bilingual pixel type | Fusion Pixel for Simplified Chinese and Silkscreen for Latin text and Dex numbers. Pixel type appears in controls and displays. Annotations and long text use regular type. |
 | Palette | Shell red `#E11734`, bezel cream `#F2E6D4`, scan green `#256039`, and lens blue `#148ACC`. The palette also defines status colors and suggested area coverage. |
 
-![Chinese and English pixel typography samples](docs/design/mock-typography-pixel.png)
+![Chinese and English pixel typography samples](../design/mock-typography-pixel.png)
 
-[Full design system](DESIGN_SYSTEM.en.md) · [Palette and color balance](docs/design/pocketdex-color-palette-pixel.png) · [Component preview source](docs/design/components-preview.html)
+[Full design system](design-system.md) · [Palette and color balance](../design/pocketdex-color-palette-pixel.png) · [Component preview source](../design/components-preview.html)
 
 Clone the repository and open `docs/design/components-preview.html` in a browser to try the controls. The bundled fonts support offline use. The preview uses sample data.
 
@@ -29,10 +29,10 @@ This public repository covers the mobile Web app, demos, and documentation. The 
 
 | Document | What it covers |
 | --- | --- |
-| [Product specification](PRODUCT_SPEC.en.md) | MVP scope, scan experience, device UI, and acceptance criteria |
-| [Architecture](ARCHITECTURE.en.md) | Client and API boundaries, catalog, audio, and privacy |
-| [Engineering plan](ENGINEERING_PLAN.en.md) | Dependencies, milestones, and device testing |
-| [Repository guidelines](AGENTS.en.md) | Engineering, language, and verification conventions |
+| [Product specification](product-spec.md) | MVP scope, scan experience, device UI, and acceptance criteria |
+| [Architecture](architecture.md) | Client and API boundaries, catalog, audio, and privacy |
+| [Engineering plan](engineering-plan.md) | Dependencies, milestones, and device testing |
+| [Repository guidelines](repository-guidelines.md) | Engineering, language, and verification conventions |
 
 The design system and interactive component preview are available. Camera recognition, Mandarin narration, and the WeChat client are planned.
 

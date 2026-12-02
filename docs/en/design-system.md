@@ -1,21 +1,21 @@
-# PocketDex Brand & Design System
+# PocketDex · 口袋图鉴 Brand & Design System
 
-[简体中文](DESIGN_SYSTEM.md)
+[简体中文](../zh-CN/design-system.md)
 
 **Version**　v0.7
 **Baseline**　The full-screen prototype establishes color and shared interaction rules. Device proportions and mechanical details remain under design review.
 
-[Open the interactive component preview](docs/design/components-preview.html)
+[Open the interactive component preview](../design/components-preview.html)
 
 ## Brand Direction
 
 PocketDex opens directly to a handheld scanner. The red body evokes an animated handheld device, the green display guides the user, and the blue lens and short indicator bar establish device status. Identification reveals color artwork and catalog facts in the same display.
 
-Use **PocketDex** as the product name and **POCKETDEX** on the device. The interface defaults to Simplified Chinese, with direct labels such as “Scan,” “Scanning…,” and “Continue scanning.” Species entries may show both languages.
+Use **PocketDex** in English and **口袋图鉴** in Chinese. Bilingual headings can show both names. The English device wordmark can use **POCKETDEX**. The interface defaults to Simplified Chinese, with direct labels such as “Scan,” “Scanning…,” and “Continue scanning.” Species entries may show both languages.
 
 ## Pokédex Elements
 
-![Dex number, type badges, and discovery example](docs/design/pocketdex-theme-elements-pixel.png)
+![Dex number, type badges, and discovery example](../design/pocketdex-theme-elements-pixel.png)
 
 | Element | Use |
 | --- | --- |
@@ -28,7 +28,7 @@ These examples are for design review. Scan-to-unlock remains planned.
 
 ## Pixel Icons & Motifs
 
-![Pixel icons, scan frame, sphere, and discovery badge](docs/design/pocketdex-icons-and-motifs-pixel-v4.png)
+![Pixel icons, scan frame, sphere, and discovery badge](../design/pocketdex-icons-and-motifs-pixel-v4.png)
 
 | Element | Use |
 | --- | --- |
@@ -42,7 +42,7 @@ Icons use an original 8 × 8 grid with integer scaling to 24 × 24. Motifs share
 
 ## Core Palette
 
-![Core palette, status colors, and suggested color balance](docs/design/pocketdex-color-palette-pixel.png)
+![Core palette, status colors, and suggested color balance](../design/pocketdex-color-palette-pixel.png)
 
 | Token | Hex | Use |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ These are approximate shares of a typical visible UI. Species artwork is exclude
 
 ## Pixel Typography
 
-![Chinese and English pixel font samples](docs/design/mock-typography-pixel.png)
+![Chinese and English pixel font samples](../design/mock-typography-pixel.png)
 
 | Typeface | Use |
 | --- | --- |
@@ -106,7 +106,7 @@ Both display fonts are bundled for offline preview. [Fusion Pixel](https://githu
 
 ## Sizing & Spacing
 
-![Spacing scale and container example](docs/design/mock-spacing-pixel.png)
+![Spacing scale and container example](../design/mock-spacing-pixel.png)
 
 Use a 4 px logical step and map it to the platform's styling units.
 
@@ -124,7 +124,7 @@ Component margin defaults to zero. Parent containers own spacing through gaps. D
 
 ## Alignment
 
-![Left, center, and right alignment](docs/design/mock-alignment-pixel.png)
+![Left, center, and right alignment](../design/mock-alignment-pixel.png)
 
 - **Left.** Headings, species names, prose, input labels and values, errors, and names in stat rows. Use a shared left edge for field labels, controls, and help text.
 - **Center.** Button text and icon groups, idle instructions, scanning status, and single card icons.
@@ -134,7 +134,7 @@ Align the scan key in the center column, with direction and secondary controls a
 
 ## Buttons
 
-![Primary, secondary, icon, text, and disabled buttons](docs/design/mock-buttons-pixel.png)
+![Primary, secondary, icon, text, and disabled buttons](../design/mock-buttons-pixel.png)
 
 | Variant | Defaults |
 | --- | --- |
@@ -152,7 +152,7 @@ Use 16 px labels and 8 px between icon and text. Use one primary action per grou
 
 ## Inputs
 
-![Single line, search, and multiline inputs](docs/design/mock-inputs-pixel.png)
+![Single line, search, and multiline inputs](../design/mock-inputs-pixel.png)
 
 Inputs support future search and settings pages. The scan home remains camera- and control-led.
 

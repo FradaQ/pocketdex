@@ -1,6 +1,6 @@
-# PocketDex 工程计划 / Engineering Plan
+# 口袋图鉴 · PocketDex 工程计划 / Engineering Plan
 
-[English](ENGINEERING_PLAN.en.md)
+[English](../en/engineering-plan.md)
 
 **状态**　草案，待项目负责人评审。批准后开始实现。
 

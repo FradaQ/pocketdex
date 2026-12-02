@@ -1,8 +1,8 @@
-# PocketDex 仓库协作指引 / Repository Guidelines
+# 口袋图鉴 · PocketDex 仓库协作指引 / Repository Guidelines
 
-[English](AGENTS.en.md)
+[English](docs/en/repository-guidelines.md)
 
-PocketDex 是一个以相机识别宝可梦为核心的公开 Web 项目。修改产品行为前，先阅读[产品规格](PRODUCT_SPEC.md)、[架构设计](ARCHITECTURE.md)和[工程计划](ENGINEERING_PLAN.md)。当前阶段仅编写规划文档，待项目负责人批准后开始实现。
+PocketDex 是一个以相机识别宝可梦为核心的公开 Web 项目。修改产品行为前，先阅读[产品规格](docs/zh-CN/product-spec.md)、[架构设计](docs/zh-CN/architecture.md)和[工程计划](docs/zh-CN/engineering-plan.md)。当前阶段仅编写规划文档，待项目负责人批准后开始实现。
 
 ## 沟通与文档语言 / Communication and Documentation
 

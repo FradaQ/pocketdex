@@ -1,6 +1,6 @@
-# PocketDex
+# 口袋图鉴 · PocketDex
 
-[English](README.en.md)
+> **简体中文** · **[Read in English →](docs/en/README.md)**
 
 **打开就是一台红色手持图鉴。**
 
@@ -19,7 +19,7 @@ PocketDex 是一个中文优先的私人学习项目。用手机对准玩具、�
 
 ![PocketDex 的中英文像素字体样张](docs/design/mock-typography-pixel.png)
 
-[完整品牌与设计规范](DESIGN_SYSTEM.md) · [查看色板和配色比例](docs/design/pocketdex-color-palette-pixel.png) · [下载组件预览 HTML](docs/design/components-preview.html)
+[完整品牌与设计规范](docs/zh-CN/design-system.md) · [查看色板和配色比例](docs/design/pocketdex-color-palette-pixel.png) · [下载组件预览 HTML](docs/design/components-preview.html)
 
 在本地打开 `docs/design/components-preview.html` 可试按扫描和收藏、测试输入状态，并查看对齐和间距。网页预览依赖同目录下的 `fonts/`，克隆仓库后可离线查看。预览使用示例数据。
 
@@ -29,9 +29,9 @@ PocketDex 是一个中文优先的私人学习项目。用手机对准玩具、�
 
 | 文档 | 内容 |
 | --- | --- |
-| [产品规格 / Product Specification](PRODUCT_SPEC.md) | 首版范围、扫描体验、界面与验收 |
-| [架构设计 / Architecture](ARCHITECTURE.md) | 技术边界、数据、音频和隐私 |
-| [工程计划 / Engineering Plan](ENGINEERING_PLAN.md) | 平台依赖、里程碑与真机验证 |
+| [产品规格 / Product Specification](docs/zh-CN/product-spec.md) | 首版范围、扫描体验、界面与验收 |
+| [架构设计 / Architecture](docs/zh-CN/architecture.md) | 技术边界、数据、音频和隐私 |
+| [工程计划 / Engineering Plan](docs/zh-CN/engineering-plan.md) | 平台依赖、里程碑与真机验证 |
 | [仓库协作指引 / Repository Guidelines](AGENTS.md) | 开发约定、文档语言与验证要求 |
 
 当前阶段已完成设计系统和交互预览。相机识别、普通话朗读与微信端仍在规划中。欢迎通过 [Issue](https://github.com/FradaQ/pocketdex/issues) 反馈或通过 Pull Request 提交设计、文档和 Web 改进。

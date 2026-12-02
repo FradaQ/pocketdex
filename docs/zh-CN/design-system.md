@@ -1,21 +1,21 @@
-# PocketDex 品牌与设计规范 / Brand & Design System
+# 口袋图鉴 · PocketDex 品牌与设计规范 / Brand & Design System
 
-[English](DESIGN_SYSTEM.en.md)
+[English](../en/design-system.md)
 
 **版本**　v0.7
 **基线**　以当前全屏原型的配色为准，供手机 Web App（H5）与微信小程序共用。本文定义组件与布局的默认值。整机比例和机械造型继续在原型中评审。
 
-[打开组件交互预览](docs/design/components-preview.html)
+[打开组件交互预览](../design/components-preview.html)
 
 ## 品牌方向 / Brand Direction
 
 PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保留动画时代手持设备的感觉，绿色小屏提示下一步，蓝色镜头灯和短横灯提示机器状态。识别成功后，彩色照片和条目资料在同一块小屏出现。
 
-产品名称统一写 **PocketDex**，设备上可使用全大写 **POCKETDEX**。界面默认使用简体中文。操作和状态文案用简短直接的词，例如「扫描」「扫描中…」「继续扫描」。英文物种名可用于图鉴条目，与中文名形成对照。
+中文名使用 **口袋图鉴**，英文名使用 **PocketDex**。双语标题可并列显示，设备英文标识可使用全大写 **POCKETDEX**。界面默认使用简体中文。操作和状态文案用简短直接的词，例如「扫描」「扫描中…」「继续扫描」。英文物种名可用于图鉴条目，与中文名形成对照。
 
 ## 图鉴主题元素 / Pokédex Elements
 
-![PocketDex 宝可梦主题示例，包含编号、属性徽章和首次发现提示](docs/design/pocketdex-theme-elements-pixel.png)
+![PocketDex 宝可梦主题示例，包含编号、属性徽章和首次发现提示](../design/pocketdex-theme-elements-pixel.png)
 
 | 元素 | 使用方式 |
 | --- | --- |
@@ -28,7 +28,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 像素图标与装饰 / Pixel Icons & Motifs
 
-![PocketDex 图标与装饰样例，包含扫描、语音、收藏、图鉴、翻页及三种装饰](docs/design/pocketdex-icons-and-motifs-pixel-v4.png)
+![PocketDex 图标与装饰样例，包含扫描、语音、收藏、图鉴、翻页及三种装饰](../design/pocketdex-icons-and-motifs-pixel-v4.png)
 
 | 元素 | 用途与规范 |
 | --- | --- |
@@ -42,7 +42,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 核心配色 / Core Palette
 
-![PocketDex 核心配色、状态色与建议使用比例](docs/design/pocketdex-color-palette-pixel.png)
+![PocketDex 核心配色、状态色与建议使用比例](../design/pocketdex-color-palette-pixel.png)
 
 | 色值 | 设计变量 / Token | 用途 |
 | --- | --- | --- |
@@ -95,18 +95,18 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 像素字体样张 / Pixel Typography
 
-![中文字样皮卡丘、扫描中和新发现，英文字样 PocketDex、No. 025 和 Scanning](docs/design/mock-typography-pixel.png)
+![中文字样皮卡丘、扫描中和新发现，英文字样 PocketDex、No. 025 和 Scanning](../design/mock-typography-pixel.png)
 
 | 字体 | 用途 |
 | --- | --- |
 | 中文　Fusion Pixel 12 px 简体中文 | 小屏物种名、卡片和控件中的中文。展示文案优先用 24 或 36 px。 |
 | 英文　Silkscreen | PocketDex 字标、图鉴编号、英文卡片和控件。 |
 
-[打开可缩放的字体预览](docs/design/components-preview.html#typography)。两种展示字体均随本地预览加载。[Fusion Pixel 项目与许可证](https://github.com/TakWolf/fusion-pixel-font) · [Silkscreen 项目与许可证](https://github.com/googlefonts/silkscreen)
+[打开可缩放的字体预览](../design/components-preview.html#typography)。两种展示字体均随本地预览加载。[Fusion Pixel 项目与许可证](https://github.com/TakWolf/fusion-pixel-font) · [Silkscreen 项目与许可证](https://github.com/googlefonts/silkscreen)
 
 ## 尺寸与间距 / Sizing & Spacing
 
-![间距刻度与容器内边距示意](docs/design/mock-spacing-pixel.png)
+![间距刻度与容器内边距示意](../design/mock-spacing-pixel.png)
 
 以下以设计逻辑像素（px）标注。H5 与微信小程序共用同一组数字和含义，由各端样式负责单位映射。尺寸以 4 px 为基本步长。
 
@@ -124,7 +124,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 对齐 / Alignment
 
-![左对齐、居中与右对齐示意](docs/design/mock-alignment-pixel.png)
+![左对齐、居中与右对齐示意](../design/mock-alignment-pixel.png)
 
 | 对齐方式 | 使用场景 |
 | --- | --- |
@@ -136,7 +136,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 按钮 / Buttons
 
-![主按钮、次按钮、图标按钮、文字按钮及禁用状态](docs/design/mock-buttons-pixel.png)
+![主按钮、次按钮、图标按钮、文字按钮及禁用状态](../design/mock-buttons-pixel.png)
 
 | 类型 / Variant | 默认尺寸和样式 | 示例 |
 | --- | --- | --- |
@@ -154,7 +154,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 ## 输入框 / Inputs
 
-![单行输入、搜索与多行输入示意](docs/design/mock-inputs-pixel.png)
+![单行输入、搜索与多行输入示意](../design/mock-inputs-pixel.png)
 
 输入框适用于未来的搜索或设置页面。扫描首页继续以相机和实体感按键为主。
 

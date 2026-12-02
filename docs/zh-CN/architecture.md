@@ -1,8 +1,8 @@
-# PocketDex 架构设计 / Architecture
+# 口袋图鉴 · PocketDex 架构设计 / Architecture
 
-[English](ARCHITECTURE.en.md)
+[English](../en/architecture.md)
 
-**状态**　提案。参见[产品规格](PRODUCT_SPEC.md)和[工程计划](ENGINEERING_PLAN.md)。
+**状态**　提案。参见[产品规格](product-spec.md)和[工程计划](engineering-plan.md)。
 
 ## 仓库结构 / Repository Layout
 
@@ -22,11 +22,11 @@ packages/
   catalog/                 已校验的版本化 PokéAPI 快照
 scripts/                   图鉴导入和语音生成脚本
 tests/                     接口约定、控制器和集成测试样例
-docs/                      真机检查和私有评估流程
+docs/                      设计素材、预览与双语文档
+  design/
+  zh-CN/
+  en/
 AGENTS.md
-ARCHITECTURE.md
-ENGINEERING_PLAN.md
-PRODUCT_SPEC.md
 ```
 
 拟使用 npm workspaces 和一份锁文件。Web 采用 Taro、React 和 TypeScript，微信小程序另用私有代码库。HTTPS 服务采用 Node.js 和 TypeScript。私有测试媒体独立保存，构建产物和含密钥的本地配置由 Git 忽略。
