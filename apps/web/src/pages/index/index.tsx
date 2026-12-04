@@ -124,7 +124,11 @@ export default function Index() {
           )}
           {phase === 'result' && (
             <div className="entry">
-              <div className="entry-art" aria-hidden="true"><PixelIcon name="pixel-ball" /></div>
+              <div className="entry-art" aria-hidden="true">
+                {species.hasArtwork
+                  ? <img src={`./static/species/${dexNumber(species.id)}.svg`} alt="" />
+                  : <PixelIcon name="pixel-ball" />}
+              </div>
               <div className="entry-data">
                 <p className="dex-number">No. {dexNumber(species.id)}</p>
                 <h2>{species.zh}</h2><p lang="en">{species.en}</p>

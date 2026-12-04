@@ -8,6 +8,7 @@ module.exports = {
   compiler: { type: 'webpack5', prebundle: { enable: false } },
   copy: {
     patterns: [
+      { from: 'src/assets/species', to: 'dist/static/species' },
       { from: '../../docs/design/fonts', to: 'dist/static/fonts' },
       { from: '../../docs/design/pixelarticons-LICENSE.txt', to: 'dist/static/pixelarticons-LICENSE.txt' },
     ],
