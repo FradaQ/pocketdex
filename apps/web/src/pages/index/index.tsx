@@ -4,11 +4,10 @@ import { readDiscoveries, saveDiscoveries } from '../../features/discoveries';
 import { useCameraPreview } from '../../features/useCameraPreview';
 import PixelIcon, { type PixelIconName } from '../../features/PixelIcon';
 
-const collectionEntries = [...catalog].sort((a, b) => a.id - b.id);
 const pageSize = 4;
-const pageCount = Math.ceil(collectionEntries.length / pageSize);
+const pageCount = Math.ceil(catalog.length / pageSize);
 
-const typeIcons = {
+const typeIcons: Partial<Record<SpeciesType, PixelIconName>> = {
   电: 'zap',
   草: 'leaf',
   毒: 'poison',
@@ -17,14 +16,13 @@ const typeIcons = {
   飞行: 'wind',
   一般: 'normal',
   妖精: 'fairy',
-  超能力: 'psychic',
-} satisfies Record<SpeciesType, PixelIconName>;
+};
 
 type Phase = 'idle' | 'arming' | 'scanning' | 'result';
 
 export default function Index() {
   const [phase, setPhase] = useState<Phase>('idle');
-  const [selected, setSelected] = useState(catalog[0].id);
+  const [selected, setSelected] = useState(25);
   const [discoveries, setDiscoveries] = useState(readDiscoveries);
   const [isNew, setIsNew] = useState(false);
   const [storageFailed, setStorageFailed] = useState(false);
@@ -33,7 +31,7 @@ export default function Index() {
   const { video, camera, start, stop } = useCameraPreview();
   const scanTimer = useRef<number | null>(null);
   const species = catalog.find(entry => entry.id === selected) ?? catalog[0];
-  const found = Object.keys(discoveries).length;
+  const found = catalog.filter(({ id }) => discoveries[id]).length;
 
   useEffect(() => {
     function cancelPending() {
@@ -125,14 +123,15 @@ export default function Index() {
           {phase === 'result' && (
             <div className="entry">
               <div className="entry-art" aria-hidden="true">
-                {species.hasArtwork
-                  ? <img src={`./static/species/${dexNumber(species.id)}.svg`} alt="" />
-                  : <PixelIcon name="pixel-ball" />}
+                <img src={`./static/species/${dexNumber(species.id)}.svg`} alt="" />
               </div>
               <div className="entry-data">
                 <p className="dex-number">No. {dexNumber(species.id)}</p>
                 <h2>{species.zh}</h2><p lang="en">{species.en}</p>
-                <div className="type-row">{species.types.map(type => <span className="type-badge" data-type={type} key={type}><PixelIcon name={typeIcons[type]} />{type}</span>)}</div>
+                <div className="type-row">{species.types.map(type => {
+                  const icon = typeIcons[type];
+                  return <span className="type-badge" data-type={type} key={type}>{icon && <PixelIcon name={icon} />}{type}</span>;
+                })}</div>
               </div>
               <p className="entry-note" role="status"><strong><PixelIcon name={isNew ? "discovery" : "check"} />{isNew ? '新发现！' : '已发现'}</strong> <span><PixelIcon name="info-box" />模拟结果</span></p>
             </div>
@@ -184,7 +183,7 @@ export default function Index() {
       {showCollection && (
         <section className="collection" id="discoveries" aria-label="发现图鉴">
           <h2><span className="collection-title"><PixelIcon name="dex" />发现图鉴</span><span>{found}/{catalog.length}</span></h2>
-          <ul>{collectionEntries.slice(collectionPage * pageSize, (collectionPage + 1) * pageSize).map(entry => (
+          <ul>{catalog.slice(collectionPage * pageSize, (collectionPage + 1) * pageSize).map(entry => (
             <li key={entry.id} className={discoveries[entry.id] ? 'found' : 'undiscovered'}>
               <span>No. {dexNumber(entry.id)}</span><strong><PixelIcon name={discoveries[entry.id] ? "check" : "lock"} />{discoveries[entry.id] ? entry.zh : '未发现'}</strong>
             </li>

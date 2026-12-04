@@ -65,7 +65,8 @@ button, select { font: inherit; }
 .type-badge[data-type="水"] { background: #aad9f4; }
 .type-badge[data-type="飞行"] { background: #d1defd; }
 .type-badge[data-type="妖精"] { background: #f5cfe0; }
-.type-badge[data-type="超能力"] { background: #e8caee; }
+.type-badge[data-type="虫"] { background: #dce6a0; }
+.type-badge[data-type="地面"] { background: #edd4a1; }
 .entry-note { grid-column: 1/-1; display: flex; justify-content: space-between; font: 1rem var(--pixel); color: var(--green); }
 .entry-note span { color: var(--ink); font-size: .875rem; }
 .controls { display: grid; gap: 12px; padding: 13px 8px 20px; border-top: 2px solid var(--edge); }

@@ -4,6 +4,8 @@
 
 The recommended order is **P0 → P1 → P2 → P3**. Design samples and a component preview already exist. Status below refers to delivery in the Web app. The first development module is still to be selected.
 
+**Trial in progress.** Use National Pokédex 001–050 to verify simulated scanning and discovery, then measure the effect of the larger candidate set on live recognition errors and latency. The official first-release scope is pending review. See the [requirements and decision log](decision-log.md).
+
 | ID | Priority | Feature | Status |
 | --- | --- | --- | --- |
 | PD-01 | P0 | Mobile Web foundation and public demo. Use the red shell, original pixel icons, and three-column controls, and mock the idle, scan, result, and rescan flow. Verify iOS Safari, Android Chrome, and HTTPS. | In progress. Compiled mock flow verified. Physical-device checks pending. |
@@ -20,4 +22,4 @@ The recommended order is **P0 → P1 → P2 → P3**. Design samples and a compo
 
 - Use **Proposed, Unscheduled, In progress, Verified, or Deferred**. Move proposed features to Unscheduled after agreement to proceed. Keep the priority ranking until it changes, and mark implementation as In progress when work starts.
 - Update a row when a feature, scope, or priority changes. Use stable IDs to connect specifications, decisions, and later commits. Record evidence when acceptance checks pass.
-- The recommended starting point is PD-01 with ten sample species to verify scanning and discovery on phones.
+- PD-01 simulated scanning covers National Pokédex 001–050. Checks on physical phones are pending.

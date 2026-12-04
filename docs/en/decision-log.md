@@ -6,6 +6,21 @@ For each product discussion with a material outcome, record the date, request or
 
 ## 2026-12-04
 
+### National Pokédex 001–050 Trial
+
+- **Proposal.** The project owner has artwork for 001–050 and proposed a trial with these 50 species. First verify entries, artwork mapping, and discovery progress in simulated scans. Then use independent photos to assess live recognition and compare errors and latency with the expanded candidate set.
+- **Open.** Review trial results before deciding whether to expand the official first release.
+- **Related.** [PD-01, PD-02, PD-03, PD-08](roadmap.md).
+- **Decision.** The project owner approved the trial. Simulated targets, result artwork, and discovery entries cover 001–050. Existing discoveries outside the trial range remain in local storage, and trial progress counts only the 50 trial species.
+- **Verification.** Type checking and the production build passed. The compiled demo was checked for all 50 simulated result numbers, names, and artwork paths, repeat discovery, legacy-record preservation, and navigation across 13 pages. Physical phones and live recognition are pending.
+- **Release.** The 001–050 simulated trial was deployed to the public [Web demo](https://pocketdex-scan-demo.frada-qin.chatgpt.site).
+
+### Features After the Demo
+
+- **Feedback.** The project owner considers the current demo mature.
+- **Proposal.** Finish PD-01 checks on real iOS Safari and Android Chrome devices. For PD-02, use manual scans to verify live recognition for the initial ten species, unknown and uncertain results, and retry behavior before adding automatic scans for stable frames. Verify first discoveries, local favorites, and Mandarin narration through PD-03. Follow with PD-04 lookup and collection. Kanto expansion remains contingent on meeting MVP recognition quality and latency targets.
+- **Related.** [PD-01 through PD-04 and PD-08](roadmap.md) · [Engineering plan](engineering-plan.md).
+
 ### Preserve Detailed Icons and Refine Coarse Icons
 
 - **Decision.** Display detailed SVGs directly and use 2× pixel refinement for icons whose source grids are 23 pixels or smaller along the longest edge. Retain the source artwork.
