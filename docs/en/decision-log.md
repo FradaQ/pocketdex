@@ -4,6 +4,38 @@
 
 For each product discussion with a material outcome, record the date, request or feedback, decision or open point, and affected documents or feature IDs. Summarize relevant discussion and outcomes. Keep personal details, private configuration, and raw camera media in their private environments.
 
+## 2026-12-04
+
+### Preserve Detailed Icons and Refine Coarse Icons
+
+- **Decision.** Display detailed SVGs directly and use 2× pixel refinement for icons whose source grids are 23 pixels or smaller along the longest edge. Retain the source artwork.
+- [Pokémon icon showcase](../design/components-preview.html#pokemon-icons)
+
+### Pokémon Icon Pixel Grid
+
+- **Decision.** Render the National Pokédex 001–050 previews on a 24 × 24 pixel grid and display them at 3× integer scale. Retain the source SVGs.
+- [Pokémon icon showcase](../design/components-preview.html#pokemon-icons)
+
+### Pokémon SVG Display Size
+
+- **Decision.** Center each SVG by its artwork bounds and give narrower artwork a modest size increase while preserving aspect ratios.
+- [Pokémon icon showcase](../design/components-preview.html#pokemon-icons)
+
+### Design Showcase Typography
+
+- **Decision.** Use Fusion Pixel across showcase headings, body text, controls, and icon cards. Keep Silkscreen in the English type specimen.
+- [Type specimen](../design/components-preview.html#typography)
+
+### National Pokédex Nos. 001–050 in the Design Showcase
+
+- **Decision.** Display 50 SVGs by number with Chinese and English species names, and retain earlier candidates and references.
+- **Related.** [Pokémon icon showcase](../design/components-preview.html#pokemon-icons).
+
+### PD-01 Scan Result Artwork
+
+- **Decision.** The project owner supplied SVG artwork for National Pokédex Nos. 001–050. The simulated scan result displays the six drawings that match the ten demo targets, with a Poké Ball for the other four.
+- **Related.** [PD-01](roadmap.md).
+
 ## 2026-12-02
 
 ### PD-01 Demo Type and Discovery Icons

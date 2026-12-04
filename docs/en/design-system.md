@@ -46,7 +46,7 @@ Type labels pair a pixel icon and background color with the written type name. U
 
 Icons use an original 8 × 8 grid with integer scaling to 24 × 24. Motifs share a 12 × 12 base grid and a warm background. Keep pixel edges sharp. Icon-only buttons need names and touch targets at least 44 × 44.
 
-[View the first 20 Pokémon on the icon shortlist](../design/components-preview.html#pokemon-icons). The list includes the 10 MVP species and 10 additions. Artwork is pending.
+[View SVG icons for National Pokédex Nos. 001–050](../design/components-preview.html#pokemon-icons). The icons follow Pokédex order, and earlier candidates and references appear in a collapsible section.
 
 ## Core Palette
 
@@ -111,6 +111,8 @@ These are approximate shares of a typical visible UI. Species artwork is exclude
 | Silkscreen | Latin wordmark, Dex number, and Latin text on cards and controls. |
 
 Both display fonts are bundled for offline preview. [Fusion Pixel](https://github.com/TakWolf/fusion-pixel-font) · [Silkscreen](https://github.com/googlefonts/silkscreen)
+
+The showcase uses Fusion Pixel throughout and retains Silkscreen in the type specimen.
 
 ## Sizing & Spacing
 

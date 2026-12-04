@@ -46,7 +46,7 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 
 样例由 PocketDex 自绘。图标用 8 × 8 的基础像素网格，输出 24 × 24 时使用整数倍放大。装饰用 12 × 12 的基础网格及统一的暖白底，展示时占同等视觉区域。轮廓以等宽方块和阶梯转角构成，放大后保持硬边。触控区域建议至少 44 × 44，独立图标按钮提供中文无障碍名称。点缀颜色沿用核心配色。
 
-[查看首批 20 只宝可梦图标名单](../design/components-preview.html#pokemon-icons)。名单包含 MVP 的 10 个物种和另外 10 个候选物种。图稿待补。
+[查看全国图鉴 No. 001–050 的 SVG 图标](../design/components-preview.html#pokemon-icons)。图标按编号展示，早期候选名单与参考图可展开查看。
 
 ## 核心配色 / Core Palette
 
@@ -111,6 +111,8 @@ PocketDex 是一台打开就能扫描的随身宝可梦图鉴。红色机身保�
 | 英文　Silkscreen | PocketDex 字标、图鉴编号、英文卡片和控件。 |
 
 [打开可缩放的字体预览](../design/components-preview.html#typography)。两种展示字体均随本地预览加载。[Fusion Pixel 项目与许可证](https://github.com/TakWolf/fusion-pixel-font) · [Silkscreen 项目与许可证](https://github.com/googlefonts/silkscreen)
+
+展示页统一使用 Fusion Pixel，Silkscreen 保留在字体对照样张里。
 
 ## 尺寸与间距 / Sizing & Spacing
 
