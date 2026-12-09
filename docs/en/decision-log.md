@@ -4,6 +4,13 @@
 
 For each product discussion with a material outcome, record the date, request or feedback, decision or open point, and affected documents or feature IDs. Summarize relevant discussion and outcomes. Keep personal details, private configuration, and raw camera media in their private environments.
 
+## 2026-12-08
+
+### Public Design System Showcase
+
+- **Decision.** Publish the palette, typography, interactive components, and icon libraries as a standalone GitHub Pages showcase from `main` and `docs/`. The public showcase includes the 50 prepared SVGs.
+- **Related.** [Design guidelines](design-system.md) · [Showcase](../design/components-preview.html).
+
 ## 2026-12-04
 
 ### National Pokédex 001–050 Trial
